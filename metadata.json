@@ -1,0 +1,6 @@
+{
+  "name": "Mysuru Smart Traffic Route Finder",
+  "description": "AI-powered intelligent route finder for Mysuru, Karnataka using GPS, live Google Maps traffic routing, multiple transport modes, and Dijkstra's shortest path algorithm demonstration.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
